@@ -21,8 +21,8 @@
 - Vinyl sign shop
 
 ## Guides
-- [How to choose a sign company in Miami](https://local-business-guides.github.io/titans-of-print-and-signs-miami-doral/sign-company-in-miami/): Compare a sign company in Miami and plan clear, useful business signage in Miami.
 - [Sign Company in Miami](https://local-business-guides.github.io/titans-of-print-and-signs-miami-doral/miami-sign-company/): If you're searching for a sign company in Miami, choose one that can match the sign to its location, purpose, and deadline, then explain what the quote covers
+- [How to choose a sign company in Miami](https://local-business-guides.github.io/titans-of-print-and-signs-miami-doral/sign-company-in-miami/): Compare a sign company in Miami and plan clear, useful business signage in Miami.
 - [3d office signage Miami: a planning guide](https://local-business-guides.github.io/titans-of-print-and-signs-miami-doral/3d-office-signage-doral/): Plan distinctive 3d office signage Miami offices can use to welcome visitors and identify their space.
 - [3d logo signage Miami for a clear brand presence](https://local-business-guides.github.io/titans-of-print-and-signs-miami-doral/3d-logo-signage-doral/): 3d logo signage Miami helps your business stand out with a dimensional logo made for your space.
 - [Acrylic stand off signs Miami for polished wall displays](https://local-business-guides.github.io/titans-of-print-and-signs-miami-doral/acrylic-stand-off-signs-doral/): Acrylic stand off signs Miami add depth to lobby branding and help create a neat, readable wall display.
@@ -61,4 +61,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/titans-of-print-and-signs-miami-doral/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/titans-of-print-and-signs-miami-doral/news/rss.xml)
-- [Main resource site](https://titans-print-signs-doral.warmape5.chatgpt.site)
+- [Main resource site](https://titans-print-doral.localbusinesses1.chatgpt.site)
